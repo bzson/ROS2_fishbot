@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.8)
+project(ros2_cpp)
+add_executable(ros2_node ros2_node.cpp)
+
+# Find the rclcpp package
+find_package(rclcpp REQUIRED)
+message(STATUS ${rclcpp_INCLUDE_DIRS})
+message(STATUS ${rclcpp_LIBRARIES})
+
+# Add the rclcpp include directories to the target
+target_include_directories(ros2_node PUBLIC ${rclcpp_INCLUDE_DIRS})
+# Link the rclcpp libraries to the target
+target_link_libraries(ros2_node ${rclcpp_LIBRARIES})

@@ -1,0 +1,3 @@
+/home/szlgb/MyVScodes/Chapt1/CMakeFiles/learn_cmake.dir
+/home/szlgb/MyVScodes/Chapt1/CMakeFiles/edit_cache.dir
+/home/szlgb/MyVScodes/Chapt1/CMakeFiles/rebuild_cache.dir
